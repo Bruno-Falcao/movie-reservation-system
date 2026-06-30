@@ -1,0 +1,28 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local Go build/test artifacts
+.gocache/
+bin/
+coverage.out
+*.test
+
+# IDE/editor local settings
+.idea/
+.vscode/
+
+# Codex/agent local workspace files
+.agents/
+.codex/
+skills-lock.json
+
+# OS-generated files
+Thumbs.db
+.DS_Store
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
